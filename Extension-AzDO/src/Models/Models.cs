@@ -43,7 +43,7 @@ public class WorkItemPatchOperation
     public required string Path { get; set; }
     
     [TypeProperty("Value to be set for the property", ObjectTypePropertyFlags.Required)]
-    public required object Value { get; set; }
+    public required string Value { get; set; }
 }
 
 
