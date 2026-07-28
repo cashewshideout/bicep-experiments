@@ -1,0 +1,10 @@
+{
+  "experimentalFeaturesEnabled": {
+    "localDeploy": true
+  },
+  "extensions": {
+    "myextension": "./bin/bicep-ext-myextension",
+    "azdoworkitem": "./../src/bin/bicep-ext-azdoworkitem"
+  },
+  "implicitExtensions": []
+}
