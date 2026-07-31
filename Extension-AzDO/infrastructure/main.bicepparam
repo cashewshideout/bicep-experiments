@@ -4,7 +4,7 @@ param operationsList = [
     {
       operation: 'Add'
       path: '/fields/System.Title'
-      value: 'New Work Item 1'
+      value: 'New Work Item 12'
     }
     {
       operation: 'Add'
@@ -13,5 +13,5 @@ param operationsList = [
     }
   ]
 
-param organization = ''
-param project =  ''
+param organization = 'CashewsHideout'
+param project =  'CashewsHideout'
