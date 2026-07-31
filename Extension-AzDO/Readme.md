@@ -3,7 +3,7 @@
 
 ## Overview
 Simple Bicep Extension to create Azure DevOps Work Items.
-[Blog Post]()
+[Blog Post](https://pocketdeveloper.me/post/ilearnedsomething/07-30-2026-bicep-local-extensions/)
 
 ## Extension Source
 
@@ -47,32 +47,31 @@ bicep publish-extension --bin-osx-arm64 ./bin/release/net10.0/osx-arm64/publish/
 
 `infrastructure/parameters/main.bicepparam`
 
+There are a couple ways to authenticate to AzDO in the terminal for 
+
+Use Azure DevOps CLI Extension
+```
+az login
+az devops configure --defaults organization=https://dev.azure.com/YourOrg project=YourProject
+az devops login --organization https://dev.azure.com/YourOrg
+//Enter PAT (Work Item - Read & Write)
 ```
 
-cd Extension-AzDO/infrastructure
-
-# Install AzDO CLI Extension (One-time)
-az extension add --name azure-devops
-
+Get Access token using Azure CLI
+```
 # Login to Azure
 az login
+az account get-access-token --resource https://app.vssps.visualstudio.com
+```
 
-# Set AzDO Default
-az devops configure --defaults organization=https://dev.azure.com/YourOrg project=YourProject
-
-# Test
-az boards work-item show --as-of '2026-07-01'
-
-# Extra step if needed
-az devops login --organization https://dev.azure.com/YourOrg
-# Enter PAT (Work Item - Read & Write)
-
+### Deploy
+```
 bicep local-deploy parameters/main.bicepparam
 
 ```
 
 ## Resources
 
-[Blog Post]()
+[Blog Post](https://pocketdeveloper.me/post/ilearnedsomething/07-30-2026-bicep-local-extensions/)
 
 [Microsoft Quickstart Guide](https://github.com/Azure/bicep/blob/main/docs/experimental/local-deploy-dotnet-quickstart.md)
